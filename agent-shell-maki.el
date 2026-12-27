@@ -87,6 +87,7 @@ See `agent-shell-make-agent-config' for option matching and order."
    :buffer-name "Maki"
    :shell-prompt "Maki> "
    :shell-prompt-regexp "Maki> "
+   :icon-name "https://maki.sh/android-chrome-512x512.png"
    :welcome-function #'agent-shell-maki--welcome-message
    :needs-authentication nil
    :client-maker (lambda (buffer)
