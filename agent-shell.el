@@ -1199,6 +1199,7 @@ behavior explicitly."
                  (const :tag "Hermes" hermes)
                  (const :tag "Kimi" kimi)
                  (const :tag "Kiro" kiro)
+                 (const :tag "Maki" maki)
                  (const :tag "Mistral" le-chat)
                  (const :tag "OpenClaw" openclaw)
                  (const :tag "OpenCode" opencode)

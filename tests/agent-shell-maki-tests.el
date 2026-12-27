@@ -7,9 +7,11 @@
 ;;; Code:
 
 (ert-deftest agent-shell-maki-make-agent-config-identifier-test ()
-  "Test that Maki config is identified as maki."
-  (should (eq (map-elt (agent-shell-maki-make-agent-config) :identifier)
-              'maki)))
+  "Test that Maki config is identified as maki and sets icon URL."
+  (let ((config (agent-shell-maki-make-agent-config)))
+    (should (eq (map-elt config :identifier) 'maki))
+    (should (equal (map-elt config :icon-name)
+                   "https://maki.sh/android-chrome-512x512.png"))))
 
 (ert-deftest agent-shell-maki-config-no-authentication-test ()
   "Test that Maki config needs no authentication request."
